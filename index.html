@@ -3,69 +3,64 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Ayush Kumar - Electrical and Electronics Engineering Portfolio" />
-  <title>Ayush Kumar | Electrical & Electronics Engineer</title>
+  <meta name="description" content="Ayush Kumar is an Electrical and Electronics Engineering student exploring electrical systems, energy, EV concepts and software development." />
+  <meta name="theme-color" content="#101b2d" />
+  <meta property="og:title" content="Ayush Kumar | Electrical Engineering Student" />
+  <meta property="og:description" content="Electrical engineering, energy systems and software development portfolio." />
+  <meta property="og:type" content="website" />
+  <title>Ayush Kumar | Electrical Engineering Student</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <header class="header">
     <a class="logo" href="#home">AK<span>.</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-    <nav id="nav">
-      <a href="#home">Home</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav id="nav" aria-label="Primary navigation">
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
-      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to dark theme" aria-pressed="false">◐</button>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero" id="home">
       <div class="hero-copy reveal">
-        <p class="eyebrow">ELECTRICAL & ELECTRONICS ENGINEERING</p>
-        <h1>Hi, I'm <span>Ayush Kumar</span></h1>
-        <h2>Engineering student building smarter electrical & energy solutions.</h2>
-        <p class="hero-text">
-          I am passionate about electrical systems, renewable energy, electric vehicles,
-          power electronics and practical engineering projects.
-        </p>
+        <p class="eyebrow">ELECTRICAL ENGINEERING · ENERGY · SOFTWARE</p>
+        <h1>Building a bridge between <span>electrical systems</span> and software.</h1>
+        <p class="hero-text">I’m Ayush Kumar, an Electrical and Electronics Engineering student at Sengunthar Engineering College, developing practical knowledge across power, EV and energy systems.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#projects">View Projects</a>
-          <a class="btn secondary" href="#contact">Contact Me</a>
+          <a class="btn primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="btn secondary" href="#contact">Let’s connect</a>
         </div>
-        <div class="quick-links">
-          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
-        </div>
+        <div class="hero-meta" aria-label="Profile highlights"><span><b>01</b> Engineering student</span><span><b>02</b> Project-led learner</span><span><b>03</b> Software-capable</span></div>
       </div>
 
-      <div class="hero-photo reveal">
-        <div class="photo-ring"></div>
-        <img src="profile.png" alt="Ayush Kumar profile photo">
-        <div class="floating-card">
-          <strong>Engineering</strong>
-          <span>Electrical & Electronics</span>
-        </div>
+      <div class="hero-visual reveal" aria-label="Electrical engineering visual">
+        <div class="circuit-art" aria-hidden="true"><span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span><span class="trace trace-a"></span><span class="trace trace-b"></span><span class="trace trace-c"></span><span class="waveform">∿∿∿</span></div>
+        <div class="portrait-frame"><img src="profile.png" alt="Portrait of Ayush Kumar"></div>
+        <div class="visual-label"><span class="signal-dot"></span><span>Learning through systems</span></div>
       </div>
     </section>
 
     <section class="stats reveal">
-      <div><strong>04+</strong><span>Core Areas</span></div>
-      <div><strong>05+</strong><span>Projects & Concepts</span></div>
-      <div><strong>05+</strong><span>Technical Skills</span></div>
-      <div><strong>100%</strong><span>Learning Mindset</span></div>
+      <div><strong>05</strong><span>Engineering projects</span></div>
+      <div><strong>02</strong><span>Certifications</span></div>
+      <div><strong>03</strong><span>Skill directions</span></div>
+      <div><strong>100%</strong><span>Curiosity in practice</span></div>
     </section>
 
     <section class="section" id="about">
       <div class="section-heading reveal">
         <p class="eyebrow">ABOUT ME</p>
-        <h2>Turning engineering knowledge into practical ideas.</h2>
+        <h2>Curious about how things work, committed to making them work better.</h2>
       </div>
       <div class="about-grid">
         <div class="about-text reveal">
@@ -76,76 +71,77 @@
             automation and energy efficiency.
           </p>
           <p>
-            I enjoy learning through projects and simulations and aim to develop
-            efficient, safe and reliable engineering solutions for real-world problems.
+            Projects and simulations are how I turn classroom concepts into practical understanding. Software and digital tools support that work, helping me model ideas, communicate clearly and approach engineering problems from more than one angle.
           </p>
         </div>
         <div class="info-card reveal">
-          <div><span>Degree</span><strong>B.E. – Electrical & Electronics Engineering</strong></div>
-          <div><span>College</span><strong>Sengunthar Engineering College</strong></div>
-          <div><span>Focus</span><strong>Power • EV • Renewable Energy • Automation</strong></div>
-          <div><span>Tools</span><strong>MATLAB • AutoCAD • GitHub • MS Office</strong></div>
+          <div><span>Currently</span><strong>Electrical &amp; Electronics Engineering student</strong></div>
+          <div><span>Working interests</span><strong>Power · EV · Renewable energy · Automation</strong></div>
+          <div><span>Digital toolkit</span><strong>MATLAB · AutoCAD · MS Excel · GitHub</strong></div>
         </div>
       </div>
     </section>
 
     <section class="section dark-section" id="skills">
       <div class="section-heading reveal">
-        <p class="eyebrow">SKILLS</p>
-        <h2>Technical toolkit</h2>
+        <p class="eyebrow">02 / CAPABILITIES</p>
+        <h2>Engineering thinking, supported by digital tools.</h2>
       </div>
       <div class="skill-grid">
-        <article class="skill-card reveal"><span>01</span><h3>Core Electrical Engineering</h3><p>Power Systems, Electrical Machines, Circuit Analysis, Control Systems</p></article>
-        <article class="skill-card reveal"><span>02</span><h3>Software &amp; Tools</h3><p>MS Excel</p></article>
-        <article class="skill-card reveal"><span>03</span><h3>Technical Skills</h3><p>Electrical Wiring, Troubleshooting, Preventive Maintenance</p></article>
+        <article class="skill-card reveal"><div class="skill-index">01</div><div><h3>Core Electrical Engineering</h3><p>Power Systems, Electrical Machines, Circuit Analysis, Control Systems</p></div><span class="skill-arrow" aria-hidden="true">↗</span></article>
+        <article class="skill-card reveal"><div class="skill-index">02</div><div><h3>Energy &amp; Applied Systems</h3><p>Renewable Energy, Electric Vehicles, Power Electronics, Automation</p></div><span class="skill-arrow" aria-hidden="true">↗</span></article>
+        <article class="skill-card reveal"><div class="skill-index">03</div><div><h3>Software &amp; Tools</h3><p>MATLAB/Simulink, AutoCAD, MS Excel, GitHub and front-end fundamentals</p></div><span class="skill-arrow" aria-hidden="true">↗</span></article>
+        <article class="skill-card reveal"><div class="skill-index">04</div><div><h3>Technical Practice</h3><p>Electrical Wiring, Troubleshooting, Preventive Maintenance</p></div><span class="skill-arrow" aria-hidden="true">↗</span></article>
       </div>
     </section>
 
     <section class="section" id="projects">
       <div class="section-heading reveal">
-        <p class="eyebrow">SELECTED WORK</p>
-        <h2>Projects that show how I think.</h2>
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Concepts grounded in real engineering questions.</h2>
       </div>
       <div class="project-grid">
         <article class="project reveal">
-          <div class="project-number">01</div>
+          <div class="project-top"><span class="project-number">01</span><span class="project-type">Renewable energy</span></div>
           <h3>Solar-Powered Smart Home with Intelligent Energy</h3>
           <p>Renewable-energy based smart-home concept focused on energy efficiency, intelligent power management and sustainable electricity use.</p>
-          <div class="tags"><span>Solar</span><span>Smart Home</span><span>Energy</span></div>
+          <div class="project-details"><span>Focus</span><strong>Energy management</strong></div><div class="tags"><span>Solar</span><span>Smart Home</span><span>Energy</span></div>
         </article>
         <article class="project reveal">
-          <div class="project-number">02</div>
+          <div class="project-top"><span class="project-number">02</span><span class="project-type">EV systems</span></div>
           <h3>Battery Management System</h3>
           <p>Project work focused on battery monitoring, protection, balancing and safe energy management for electric-vehicle applications.</p>
-          <div class="tags"><span>BMS</span><span>EV</span><span>Power Electronics</span></div>
+          <div class="project-details"><span>Focus</span><strong>Battery safety</strong></div><div class="tags"><span>BMS</span><span>EV</span><span>Power Electronics</span></div>
         </article>
         <article class="project reveal">
-          <div class="project-number">03</div>
+          <div class="project-top"><span class="project-number">03</span><span class="project-type">Modeling</span></div>
           <h3>EV Energy Consumption Estimation & Modeling</h3>
           <p>Engineering study involving electric-vehicle energy consumption estimation and MATLAB/Simulink-oriented modeling.</p>
-          <div class="tags"><span>EV</span><span>MATLAB</span><span>Simulink</span></div>
+          <div class="project-details"><span>Focus</span><strong>System modeling</strong></div><div class="tags"><span>EV</span><span>MATLAB</span><span>Simulink</span></div>
         </article>
         <article class="project reveal">
-          <div class="project-number">04</div>
+          <div class="project-top"><span class="project-number">04</span><span class="project-type">Power transfer</span></div>
           <h3>Wireless Charging for Electric Vehicles</h3>
           <p>Concept exploration of wireless EV charging using electromagnetic coupling with renewable-energy integration.</p>
-          <div class="tags"><span>Wireless Charging</span><span>EV</span><span>Solar</span></div>
+          <div class="project-details"><span>Focus</span><strong>Electromagnetic coupling</strong></div><div class="tags"><span>Wireless Charging</span><span>EV</span><span>Solar</span></div>
         </article>
         <article class="project reveal">
-          <div class="project-number">05</div>
+          <div class="project-top"><span class="project-number">05</span><span class="project-type">Automotive</span></div>
           <h3>Automotive Starter Motor Analysis</h3>
           <p>Technical project focused on the working, components and performance considerations of automotive starter motor systems.</p>
-          <div class="tags"><span>Automotive</span><span>Electrical</span><span>Analysis</span></div>
+          <div class="project-details"><span>Focus</span><strong>Motor systems</strong></div><div class="tags"><span>Automotive</span><span>Electrical</span><span>Analysis</span></div>
         </article>
       </div>
     </section>
 
-    <section class="section dark-section" id="certifications">
+    <section class="section dark-section education-section" id="education">
       <div class="section-heading reveal">
-        <p class="eyebrow">CERTIFICATIONS</p>
-        <h2>Learning beyond the classroom.</h2>
+        <p class="eyebrow">04 / EDUCATION &amp; LEARNING</p>
+        <h2>Building depth one subject at a time.</h2>
       </div>
-      <div class="timeline">
+      <div class="education-grid">
+        <article class="education-card reveal"><span class="education-label">DEGREE</span><h3>B.E. – Electrical &amp; Electronics Engineering</h3><p>Sengunthar Engineering College</p></article>
+        <div class="timeline">
         <div class="timeline-item reveal">
           <span class="dot"></span>
           <div><small>NPTEL</small><h3>Fundamentals of Automotive Systems</h3><p>Covered automotive components, engine systems, transmission, braking, steering, suspension, vehicle performance and safety systems.</p></div>
@@ -154,19 +150,18 @@
           <span class="dot"></span>
           <div><small>INDUSTRY 4.0</small><h3>Basics of Industry 4.0</h3><p>Coursework covering smart manufacturing, industrial automation and connected production concepts.</p></div>
         </div>
+        </div>
       </div>
     </section>
 
     <section class="section contact-section" id="contact">
       <div class="contact-box reveal">
-        <p class="eyebrow">LET'S CONNECT</p>
-        <h2>Have an opportunity or project idea?</h2>
-        <p>I'm open to learning opportunities, internships, engineering projects and professional connections.</p>
+        <p class="eyebrow">05 / CONTACT</p>
+        <h2>Let’s talk about engineering, systems and learning.</h2>
+        <p>I’m open to learning opportunities, internships, engineering projects and professional connections.</p>
         <div class="contact-actions">
-          <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email Me</a>
-          <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn primary" href="#home">Back to top <span aria-hidden="true">↑</span></a>
         </div>
-        <p class="small-note">Replace the email and social links with your actual details before publishing.</p>
       </div>
     </section>
   </main>
